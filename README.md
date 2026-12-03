@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Gamal Ashraf
 
-### 🧠 Machine Learning & MLOps Engineer · Data Analyst
+### 🧠 Machine Learning & AI Engineer · Data Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gamal-ashraf-8b3713368)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gamal-ai)
@@ -30,8 +30,7 @@ Machine Learning Engineer & MLOps Enthusiast. Artificial Intelligence student pa
 | **Computer Vision** | OpenCV, Image Classification, Object Detection |
 | **Data Analysis** | Pandas, NumPy |
 | **Visualization** | Matplotlib, Seaborn |
-| **Databases** | MySQL |
-| **MLOps & Deployment** | Flask, FastAPI, Docker, MLflow |
+| **Databases** | SQL |
 | **Tools** | Git, GitHub, Jupyter, Google Colab, VS Code, Excel |
 | **Data Engineering** | ETL Pipelines, Data Cleaning, Feature Engineering, Dimensionality Reduction |
 | **Software Engineering** | OOP, Design Patterns, Clean Architecture |
@@ -98,7 +97,7 @@ Machine Learning Engineer & MLOps Enthusiast. Artificial Intelligence student pa
 
 | Role | Type | Time |
 |------|------|--------|
-| **Data Analytics & ML Training** | NTI Internship | 2026 |
+| **Data Analytics & ML Training** | DEPI | from 1/6/2026 to 10/12/2026 |
 
 ---
 
